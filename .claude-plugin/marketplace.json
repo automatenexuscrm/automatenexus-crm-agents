@@ -8,7 +8,7 @@
     {
       "name": "automatenexus-crm-agents",
       "source": "./",
-      "description": "Ready-made AutomateNexus CRM agents for Claude Code, on your own Claude plan. Changes wait for approval in the CRM."
+      "description": "Ready-made AutomateNexus CRM agents for Claude Code, on your own Claude plan. Daily brief and meeting prep only read; set the connection to Propose so any change waits for approval."
     }
   ],
   "description": "AutomateNexus CRM plugins for Claude Code."
