@@ -1,0 +1,20 @@
+{
+  "name": "automatenexus-crm-agents",
+  "version": "0.1.0",
+  "description": "Ready-made AutomateNexus CRM agents that run in your own Claude Code, on your own Claude plan: follow-up chaser, daily brief, stale deal review, after-meeting follow-through and meeting prep. They read your CRM through the AutomateNexus CRM connector; every change or message waits for a person's approval in the CRM.",
+  "author": {
+    "name": "AutomateNexus CRM",
+    "url": "https://automatenexuscrm.com"
+  },
+  "homepage": "https://automatenexuscrm.com/docs/integrations-setup-guides/claude-code-agent-pack",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "automatenexus",
+    "sales",
+    "follow-up",
+    "agents"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://automatenexuscrm.com/legal/privacy"
+}

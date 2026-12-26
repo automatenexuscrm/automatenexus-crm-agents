@@ -1,0 +1,15 @@
+{
+  "name": "automatenexus",
+  "owner": {
+    "name": "AutomateNexus CRM",
+    "url": "https://automatenexuscrm.com"
+  },
+  "plugins": [
+    {
+      "name": "automatenexus-crm-agents",
+      "source": "./",
+      "description": "Ready-made AutomateNexus CRM agents for Claude Code, on your own Claude plan. Changes wait for approval in the CRM."
+    }
+  ],
+  "description": "AutomateNexus CRM plugins for Claude Code."
+}
